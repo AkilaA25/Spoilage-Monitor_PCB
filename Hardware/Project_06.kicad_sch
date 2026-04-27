@@ -1,0 +1,102 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "11956ba0-23db-4b20-a7a8-1fb058e5b257")
+	(paper "A4")
+	(title_block
+		(title "Homework_07")
+		(date "2026-03-10")
+	)
+	(lib_symbols)
+	(sheet
+		(at 83.82 96.52)
+		(size 29.21 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "05b5715b-d52e-4d83-9fbf-6d3c053d6a62")
+		(property "Sheetname" "Processor_Schematic"
+			(at 83.82 95.8084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Processor_Schematic_Project_06.kicad_sch"
+			(at 83.82 111.0746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Project_06"
+				(path "/11956ba0-23db-4b20-a7a8-1fb058e5b257"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 139.7 96.52)
+		(size 31.75 13.97)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "f0f34b01-0474-4408-890b-cc62b584e41c")
+		(property "Sheetname" "Power_Schematic"
+			(at 139.7 95.8084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power_Schematic_Project_06.kicad_sch"
+			(at 139.7 111.0746 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Project_06"
+				(path "/11956ba0-23db-4b20-a7a8-1fb058e5b257"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "2")
+		)
+	)
+	(embedded_fonts no)
+)

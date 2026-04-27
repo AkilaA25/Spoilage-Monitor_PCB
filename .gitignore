@@ -1,0 +1,55 @@
+# =====================================================
+# KiCad
+# =====================================================
+
+# Backups (folder + files)
+*-backups/
+*.bak
+*.kicad_sch-bak
+*.kicad_pcb-bak
+
+# Lock files (created while a project is open)
+*.lck
+~*.lck
+
+# Per-user editor state — not part of the design
+*.kicad_prl
+
+# Footprint info cache (regenerated automatically)
+fp-info-cache
+
+# Fabrication output (regenerate when needed)
+gerbers/
+production/
+*.zip
+
+# =====================================================
+# Code Composer Studio (Eclipse-based) / MSP430
+# =====================================================
+
+# Build output
+Debug/
+Release/
+*.obj
+*.o
+*.out
+*.map
+*.lst
+*.absout
+*.d
+*.opt
+
+# Eclipse workspace metadata (user-specific)
+.metadata/
+
+# Note: keep .ccsproject, .cproject, .project, .settings/,
+# .launches/, driverlib/, targetConfigs/, and the linker
+# .cmd file — they're needed to open and build the project.
+
+# =====================================================
+# OS / editor noise
+# =====================================================
+
+.DS_Store
+Thumbs.db
+*.swp
